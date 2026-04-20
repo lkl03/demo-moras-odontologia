@@ -1,2 +1,7 @@
-# demo-moras-odontologia
-Demo web para Morás Odontología — diseñada por eterlab.
+# Morás Odontología
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
